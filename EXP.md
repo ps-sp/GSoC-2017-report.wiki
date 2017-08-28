@@ -1,4 +1,4 @@
-## OPEN SOURCE DEVELOPMENT
+## Open Source Development
 
 # Insight into CI.
 * Insight into software-testing
