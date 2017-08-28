@@ -1,10 +1,9 @@
-* contribution process in github;
-* process of working on several tasks at the same time;
-* continuous integration process and automated regression testing process by means of opensource tools and free web services that have integration with github;
-* become familiar with all known opensource java static analysis tools;
-* understand that not all best practices, rules are good for particular project;
-* neither tool cover all best practices and there are a lot of overlaps between tools, but all of them have smth unique, more reliable or configurable implementations;
-* it became clear how difficult is it to resolve technical debt in existing project/code and that is not so easy to not allow it appearance during code acceptance without such checkers as static code analysers and more;
-* how to gradually (step by step) introduce new static code analysis tools to actively developed project; 
-* benefits of splitting task to multiple subtasks and deliver results to acceptance to target code base as soon as some part of the work is done;
-* big patches or Pull Requests are very difficult for maintainer to review and hard to change, rebasing changes to the latest code to avoid conflicts became also very complicated for an author of a patch.  So it is very convenient to split your changes to multiple patches if possible.
+* Contributing to open source projects especially on github.
+* Insight into CI.
+* Insight into software-testing
+* Inisght into coding standards
+* Code quality is of utmost important at checkstyle and several checks are run on a PR before it could be merged which also helps improve the developer's skills
+* Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
+* Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
+* Insight into parsing theory and working with ANTLR.
+* Walking through specifications. The work mainly related to javadoc parsing in checkstyle. Grammar , that's used for parsing design is to be based on corresponding specifications. The grammar mainly appeals to the HTML specification and the oracle documentation guidelines. Discussions for designing anything tend to take a lot of time which sort of demands one's efficient at quickly extracting the details from specifications and presenting the alternative designs that can be concluded.
