@@ -1,5 +1,6 @@
-* Contributing to open source projects especially on github.
-* Insight into CI.
+# Open Source DEVELOPMENT
+
+# Insight into CI.
 * Insight into software-testing
 * Inisght into coding standards
 * Code quality is of utmost important at checkstyle and several checks are run on a PR before it could be merged which also helps improve the developer's skills
