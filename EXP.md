@@ -28,8 +28,10 @@ Code quality is of utmost important at checkstyle. A legion of checks validate t
 
 **Random Links**
 
-[checkstyle-tester](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester) - The regression testing tool I mentioned
+[Regression Testing tool](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester)
+
 [Sample cobertura report]()
+
 [Sample PIT report]()
 
 ***
