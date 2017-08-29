@@ -38,8 +38,31 @@ Code quality is of utmost important at checkstyle. A legion of checks validate t
 
 ## CI
 
-To _precisely_ define and differentiate and understand continuous integeration, continuous deployment and continuous delivery has been some task for me. I feel much comfortable at just intuitively grabbing the concept from whatever the name directs at. Anyway, theoritical disucssions about these concepts is for some other day and we can just dive into the CI servers at checkstyle. Checkstyle uses more than 10 CI servers as of Aug, 2017 and there statuses for the main repository can be looked at below:
+To _precisely_ define and differentiate and understand continuous integeration, continuous deployment and continuous delivery has been some task for me. I feel much comfortable at just intuitively grabbing the concept from whatever the name directs at. Anyway, theoritical disucssions about these concepts is for some other day and we can just dive into the CI servers at checkstyle. Checkstyle uses about 10 CI servers as of Aug, 2017 and statuses of 8 of them for the main repository, as of 29 Aug 2017, can be looked at below:
 
+<p><a href="https://travis-ci.org/checkstyle/checkstyle/builds"><img src="https://camo.githubusercontent.com/b47b4aa0ecd5d89ae79640c9724cf1734b5a7269/68747470733a2f2f7472617669732d63692e6f72672f636865636b7374796c652f636865636b7374796c652e737667" alt="" data-canonical-src="https://travis-ci.org/checkstyle/checkstyle.svg" style="max-width:100%;"></a>
+<a href="https://ci.appveyor.com/project/checkstyle/checkstyle/history"><img src="https://camo.githubusercontent.com/05ff7560846e3a37cd8c779723e16af51de02dd2/68747470733a2f2f63692e6170707665796f722e636f6d2f6170692f70726f6a656374732f7374617475732f727736627733646c396b7068367563633f7376673d74727565" alt="" data-canonical-src="https://ci.appveyor.com/api/projects/status/rw6bw3dl9kph6ucc?svg=true" style="max-width:100%;"></a>
+<a href="https://teamcity.jetbrains.com/viewType.html?buildTypeId=Checkstyle_IdeaInspectionsMaster"><img src="https://camo.githubusercontent.com/cc9d68971272316de25733fe6b99324b9e2cafb5/68747470733a2f2f696d672e736869656c64732e696f2f7465616d636974792f687474702f7465616d636974792e6a6574627261696e732e636f6d2f732f436865636b7374796c655f49646561496e7370656374696f6e734d61737465722e7376673f6c6162656c3d5465616d43697479253230696e7370656374696f6e73" alt="" data-canonical-src="https://img.shields.io/teamcity/http/teamcity.jetbrains.com/s/Checkstyle_IdeaInspectionsMaster.svg?label=TeamCity%20inspections" style="max-width:100%;"></a>
+<a href="https://codeship.com/projects/124310"><img src="https://camo.githubusercontent.com/d62464355028cd9f3766253a8087a4f1b9e80213/68747470733a2f2f636f6465736869702e636f6d2f70726f6a656374732f36376238313461302d386665652d303133332d396235392d3032613137303238396238632f7374617475733f6272616e63683d6d6173746572" alt="" data-canonical-src="https://codeship.com/projects/67b814a0-8fee-0133-9b59-02a170289b8c/status?branch=master" style="max-width:100%;"></a>
+<a href="https://circleci.com/gh/checkstyle/checkstyle/tree/master"><img src="https://camo.githubusercontent.com/6a062e89e77823256b78e46bd891e3004a4a39f5/68747470733a2f2f636972636c6563692e636f6d2f67682f636865636b7374796c652f636865636b7374796c652f747265652f6d61737465722e7376673f7374796c653d737667" alt="" data-canonical-src="https://circleci.com/gh/checkstyle/checkstyle/tree/master.svg?style=svg" style="max-width:100%;"></a>
+<a href="https://app.wercker.com/project/bykey/cd383127330ff96f89f1a78e8fd1a557"><img src="https://camo.githubusercontent.com/e3f30c5a216bd4b0685fd69349c7b1950a94786a/68747470733a2f2f6170702e776572636b65722e636f6d2f7374617475732f63643338333132373333306666393666383966316137386538666431613535372f732f6d6173746572" alt="" data-canonical-src="https://app.wercker.com/status/cd383127330ff96f89f1a78e8fd1a557/s/master" style="max-width:100%;"></a>
+<a href="https://app.shippable.com/projects/577032be3be4f4faa56adb38"><img src="https://camo.githubusercontent.com/040ba8d0a290cbb977b5b1c1252c3a79230dbd4e/68747470733a2f2f696d672e736869656c64732e696f2f736869707061626c652f3537373033326265336265346634666161353661646233382f6d61737465722e7376673f6c6162656c3d736869707061626c65" alt="" data-canonical-src="https://img.shields.io/shippable/577032be3be4f4faa56adb38/master.svg?label=shippable" style="max-width:100%;"></a>
+<a href="https://codecov.io/github/checkstyle/checkstyle?branch=master"><img src="https://camo.githubusercontent.com/eb7bb457c855ce648ad746297722f6b404d08d72/68747470733a2f2f636f6465636f762e696f2f6769746875622f636865636b7374796c652f636865636b7374796c652f636f7665726167652e7376673f6272616e63683d6d6173746572" alt="" data-canonical-src="https://codecov.io/github/checkstyle/checkstyle/coverage.svg?branch=master" style="max-width:100%;"></a></p>
+
+Description of a few CIs employed at checkstyle:
+
+* **Travis-ci** - It runs several tests on checkstyle in the UNIX environment and with several `-Duser.language` and `-Duser.region` settings, i.e locale settings, for maven.Yes, checkstyle supports various languages. You can 
+ learn more about the kinds of locales checkstyle can support and the kinds of messages generated by checkstyle by looking at the `*.properties` files [in these directories](https://github.com/checkstyle/checkstyle/tree/master/src/main/resources/com/puppycrawl/tools/checkstyle/checks)
+
+* **AppVeyor** - It runs `mvn verify` with different settings and the maven site plugin in Windows Environment,
+
+* **TeamCity** - It inspects code for several miscellaneous aspects which lead to poor design, or potential bugs or redundancy and so on.
+
+* **Wercker** - It executes no exception tests and no error tests by running checkstyle on various repositories. Just a side note, wercker has been bought by oracle.
+
+* **Shippable** - Take cares of all the PIT mutation testing that is done on checkstyle.
+
+* **Codeco** - Checks code coverage.
 
 
 
