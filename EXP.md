@@ -117,6 +117,8 @@ A modified version of Richard's script can be found at my fork [here](https://gi
 
 Previously not having a significant experience of working with bash scripts, working on this script was quite a positive experience for me. Right now the modifications have not been pulled in the master and remain in my fork but hopefully they shall be merged soon and an [issue](https://github.com/checkstyle/contribution/issues/261) already exists for this at the corresponding repository.
 
+Also, eventually one more thing was realized that, along with this new script, the [existing groovy script](https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/diff.groovy), which did regression testing based on the violations logged by checks, should also be run since poor implementation or incorrect implementation of checks or checks that relied on particular elements in parse trees may produce difference counts at times and apparently one can't always predict which checks would get impacted from the changes in Javadoc grammar. Thus, regression testing for all javadoc checks along with the regression testing for the parse trees produced was the norm for all the grammar impacting commits.   
+
 **Random Links**
 
 [Groovy script that failed](https://github.com/ps-sp/contribution/commit/ae2bce73f2f581009889535bec877068b3bbf7b3)
@@ -125,6 +127,8 @@ Previously not having a significant experience of working with bash scripts, wor
 
 [ANTLR regression test report produced with my modified script](https://sample-antlr-report.netlify.com/)
  
+[Tool that actually produces the final diff report](https://github.com/checkstyle/contribution/tree/master/patch-diff-report-tool)
+
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
