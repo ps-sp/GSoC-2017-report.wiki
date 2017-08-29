@@ -30,6 +30,8 @@ Code quality is of utmost important at checkstyle. A legion of checks validate t
 
 [Regression Testing tool](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester)
 
+[Interesting PMD failure](https://github.com/checkstyle/checkstyle/pull/4751#discussion_r128114571)
+
 [Sample cobertura report]()
 
 [Sample PIT report]()
