@@ -95,10 +95,9 @@ Lines Added: 408       Lines Removed: 393
 
 SLOC count for [Javadoc Lexer grammar](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4)
 ```
- git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  /home/ps/workspace/checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
+git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  /home/ps/workspace/checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
 Lines Added: 18       Lines Removed: 11
 ```
-
 
 **Random Links**
 
@@ -107,6 +106,11 @@ Lines Added: 18       Lines Removed: 11
 [ANTLR documentation](https://github.com/antlr/antlr4/blob/master/doc/index.md)
 
 [ANTLR github](https://github.com/antlr/)
+
+***
+
+## Regression Testing
+
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
