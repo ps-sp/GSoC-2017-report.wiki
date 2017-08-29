@@ -128,10 +128,19 @@ Also, eventually one more thing was realized that, along with this new script, t
 [Tool that actually produces the final diff report](https://github.com/checkstyle/contribution/tree/master/patch-diff-report-tool)
 
 [ANTLR regression test report produced with my modified script](https://sample-antlr-report.netlify.com/)
+
+***
  
+## Challenges
 
-
-* Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
-* Insight into parsing theory and working with ANTLR.
-* Walking through specifications. The work mainly related to javadoc parsing in checkstyle. Grammar , that's used for parsing design is to be based on corresponding specifications. The grammar mainly appeals to the HTML specification and the oracle documentation guidelines. Discussions for designing anything tend to take a lot of time which sort of demands one's efficient at quickly extracting the details from specifications and presenting the alternative designs that can be concluded.
+
+* The grammar appeals to the HTML specification and the oracle documentation guidelines. Discussing them and reaching a common conclusion with all collaborators required a great deal of discussion and thus a great deal of time.
+
+* Few times it so happened that organization admins were highly occupied which resulted in delayed review cycles. 
+
+* Work division and PR management. The reports of regression testing ended up getting unmanageable for the reivewers a few times because of high difference counts. This imposed a greater need for me to understand the importance of dividing work which also happens to speed up review cycles and acceptance.
+
+* No single formal specification to look at. The javadoc parse tree was supposed to be in sync with the javadoc tool and the javadoc tool should be based on the javadoc syntax given in [oracle docs](http://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html), but it isn't that simple, there were several nuances attached and at times a greater need was felt for an _exhaustive_ set production rules for 'javadoc' language.
+
+* We had to improvise as we went on because there is no formally established grammar for javadoc. For example, have a look at [issues/4752](https://github.com/checkstyle/checkstyle/issues/4752), where first it was concieved that we should support a feature, spent a lot of time digging through specifications available, finally realized that it's no point supporting that issue. Though of course, such discussions are necessary and I would rather even call them vital but deadlines have no respect for them as such.
