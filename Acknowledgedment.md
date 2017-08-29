@@ -1,0 +1,5 @@
+I really would like to thank my mentor [Vladislav Lisetskii](https://github.com/Vladlis) for his much needed guidance and devotion to the project. We discussed about the project almost on a daily basis which I feel is not that easy to find in open source colloborations. He was always available whenever I needed him to be. Also, another of his noteworthy attributes was that he was very and patient with me and always took into consideration whatever I had to say. Working with him was lot of fun for me and I hope I was able to reciprocate the same for him.
+
+Also, I would like to thank all the other members at checkstyle especially [Roman Ivanov](https://github.com/romani) and [Richard Veach](https://github.com/rnveach) for their indispensable contributions and for all their guidance. I also would like to thank [Andrei Selkin](https://github.com/MEZk) with whom I worked on few issues soon after joining checkstyle.
+
+Also, I would like to thank each and every person who has made this journey possible for me.
