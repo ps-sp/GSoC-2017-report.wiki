@@ -35,7 +35,13 @@ Code quality is of utmost important at checkstyle. A legion of checks validate t
 [Sample PIT report]()
 
 ***
+
 ## CI
+
+To _precisely_ define and differentiate and understand continuous integeration, continuous deployment and continuous delivery has been some task for me. I feel much comfortable at just intuitively grabbing the concept from whatever the name directs at. Anyway, theoritical disucssions about these concepts is for some other day and we can just dive into the CI servers at checkstyle. Checkstyle uses more than 10 CI servers as of Aug, 2017 and there statuses for the main repository can be looked at below:
+
+
+
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
