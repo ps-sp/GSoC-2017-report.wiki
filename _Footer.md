@@ -1,1 +1,1 @@
-Final post in project thread in mailing list: [link](link)
+checkstyle mailing list report
