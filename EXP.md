@@ -85,6 +85,21 @@ If I am to pick just one, most exciting tool from all those I encountered in my 
 
 So basically, what you have to do to generate a parser using the ANTLR tool is have a lexer grammar, like [this one](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4), have a parser grammar, like [this one](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4) or reather have combined grammar and feed it to the ANTLR tool using the right commands. ANTLR then gives several options to visualize _(a GUI too)_, process _(visitor design pattern/listeners)_, modify and do so many other things with the parse tree generated with the ANTLR parser. I wouldn't like to go any further into ANTLR and there already exists a complete reference book just for it.
 
+**Random Facts**
+
+SLOC count for [Parser grammar](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4)
+```
+git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  /home/ps/workspace/checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
+Lines Added: 408       Lines Removed: 393
+```
+
+SLOC count for [Javadoc Lexer grammar](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4)
+```
+ git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  /home/ps/workspace/checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
+Lines Added: 18       Lines Removed: 11
+```
+
+
 **Random Links**
 
 [The Definitive ANTLR 4 Reference](https://pragprog.com/book/tpantlr2/the-definitive-antlr-4-reference)
