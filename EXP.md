@@ -76,6 +76,23 @@ Description of a few CIs employed at checkstyle:
 
 [Interesting Shippable failure](https://github.com/checkstyle/checkstyle/pull/4751#discussion_r128120368)
 
+***
+
+
+## The ANTLR Tool
+
+If I am to pick just one, most exciting tool from all those I encountered in my GSoC project it would be this. My primary objective was javadoc parser optimization. Javadoc Parsing is done using the [ANTLR](http://www.antlr.org/) tool. To understand the working of the ANTLR tool I had to first get a grasp on the basic parsing theory. So, I started with Chomsky's hierarchy and kept skimming through Wikipedia and whatever resources I could get my hands on to understand how parsers work during the first week of my project. Also, I had been granted access to the _The Definitive ANTLR 4 Reference_ by my mentor and I had nothing to complain about. Just a side note, _The Definitive ANTLR 4 Reference_ describes the working of the quite vivid and powerful ANTLR tool very beautifully and thoroughly, kudos to [Terence Parr](https://en.wikipedia.org/wiki/Terence_Parr).
+
+So basically, what you have to do to generate a parser using the ANTLR tool is have a lexer grammar, like [this one](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4), have a parser grammar, like [this one](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4) or reather have combined grammar and feed it to the ANTLR tool using the right commands. ANTLR then gives several options to visualize _(a GUI too)_, process _(visitor design pattern/listeners)_, modify and do so many other things with the parse tree generated with the ANTLR parser. I wouldn't like to go any further into ANTLR and there already exists a complete reference book just for it.
+
+**Random Links**
+
+[The Definitive ANTLR 4 Reference](https://pragprog.com/book/tpantlr2/the-definitive-antlr-4-reference)
+
+[ANTLR documentation](https://github.com/antlr/antlr4/blob/master/doc/index.md)
+
+[ANTLR github](https://github.com/antlr/)
+
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
 * Insight into parsing theory and working with ANTLR.
