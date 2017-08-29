@@ -62,9 +62,17 @@ Description of a few CIs employed at checkstyle:
 
 * **Shippable** - Take cares of all the PIT mutation testing that is done on checkstyle.
 
-* **Codeco** - Checks code coverage.
+* **Codecov** - Checks code coverage.
 
+**Random Links**
 
+[Wercker reveals PostgreSQL JDBC driver has syntax error in javadoc](https://github.com/pgjdbc/pgjdbc/pull/926)
+
+[AppVeyor helps identify bugs in ANTLR](https://github.com/checkstyle/checkstyle/issues/4955)
+
+[AppVeyor helps identify bugs in checkstyle](https://github.com/checkstyle/checkstyle/issues/4980)
+
+[Interesting Shippable failure](https://github.com/checkstyle/checkstyle/pull/4751#discussion_r128120368)
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
