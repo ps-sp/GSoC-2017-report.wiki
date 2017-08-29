@@ -111,6 +111,7 @@ Lines Added: 18       Lines Removed: 11
 
 ## Regression Testing
 
+The regression testing took atleast 20% time of the first half of the project duration. Checkstyle already had a [regression testing tool](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester) but it was not capable of testing changes in the ANTLR grammar. Thus, we need to up the regression testing tool and give it the capabilities to test changes in ANTLR grammar. I had tried  
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
 * Several objectives had to be achieved in the short span of the project period. Chasing deadlines imposed a greated need for parallelism in work.
