@@ -90,13 +90,13 @@ So basically, what you have to do to generate a parser using the ANTLR tool is h
 SLOC count for [Javadoc Parser grammar](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4)
 ```
 git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocParser.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
-Lines Added: 408       Lines Removed: 393
+Lines Added: 417       Lines Removed: 398
 ```
 
 SLOC count for [Javadoc Lexer grammar](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4)
 ```
 git log --numstat --oneline --pretty=format: --author="Piyush Sharma"  checkstyle/checkstyle/src/main/resources/com/puppycrawl/tools/checkstyle/grammars/javadoc/JavadocLexer.g4 | gawk '{ add += $1; subs += $2;} END { printf "Lines Added: %s       Lines Removed: %s\n", add, subs}'
-Lines Added: 18       Lines Removed: 11
+Lines Added: 19       Lines Removed: 11
 ```
 
 **Random Links**
