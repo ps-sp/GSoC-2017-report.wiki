@@ -125,9 +125,10 @@ Also, eventually one more thing was realized that, along with this new script, t
 
 [The puppet check](https://github.com/rnveach/checkstyle/commit/6a2600ca9d779e17a5e9076aa0da3d0abf14f71f#diff-8582d74a6dba42fdf44e42ee5fc88127L243)
 
+[Tool that actually produces the final diff report](https://github.com/checkstyle/contribution/tree/master/patch-diff-report-tool)
+
 [ANTLR regression test report produced with my modified script](https://sample-antlr-report.netlify.com/)
  
-[Tool that actually produces the final diff report](https://github.com/checkstyle/contribution/tree/master/patch-diff-report-tool)
 
 
 * Divide and Conquer. During the initial phases it so used to happen that the produced work resulted in a lot of diff counts during regression testing making the corresponding diff reports huge and making it easy to miss something here or there. Later on, as I learnt splitting work into easily achievable tasks it became evident that having several small tasks speeds up the developement much more than working in bigger chunks. This also eases things for the reviewers resulting in quicker acceptance of code.
